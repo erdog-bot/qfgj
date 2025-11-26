@@ -1,0 +1,1 @@
+import{_ as o}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{G as r,e as t,o as n}from"./index-D39BHYEW.js";const c={};function s(_,a){const e=t("router-view");return n(),r(e)}const p=o(c,[["render",s]]);export{p as default};
